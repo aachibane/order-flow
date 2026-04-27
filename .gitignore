@@ -1,0 +1,21 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# LocalStack data (runtime state, not source)
+localstack-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+*.log
